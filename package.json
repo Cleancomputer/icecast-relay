@@ -4,8 +4,8 @@
   "description": "Relay p\u00fablico para Icecast",
   "main": "relay.js",
   "engines": {
-    "node": "18.x"
-  },
+  "node": "22.x"
+},
   "scripts": {
     "start": "node relay.js"
   },
