@@ -1,0 +1,15 @@
+{
+  "name": "icecast-relay",
+  "version": "1.0.0",
+  "description": "Relay p\u00fablico para Icecast",
+  "main": "relay.js",
+  "engines": {
+    "node": "18.x"
+  },
+  "scripts": {
+    "start": "node relay.js"
+  },
+  "dependencies": {
+    "express": "^4.19.0"
+  }
+}
